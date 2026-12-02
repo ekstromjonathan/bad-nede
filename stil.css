@@ -1,0 +1,409 @@
+:root {
+  color-scheme: light;
+  --sand: #f4efe6;
+  --papir: #fbf8f3;
+  --beige: #e6dccb;
+  --linje: #d9cebc;
+  --blekk: #2c261f;
+  --dempet: #5c5348;
+  --furu: #6b3f1c;
+  --furu-lys: #f3e6d6;
+  --idag: #f8ecdf;
+  --ferdig: #f7f3ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--sand);
+  color: var(--blekk);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.hopp {
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  padding: 0.45rem 0.7rem;
+  background: var(--papir);
+  color: var(--blekk);
+  transform: translateY(-200%);
+}
+
+.hopp:focus {
+  transform: none;
+}
+
+.omslag {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 3rem;
+}
+
+h1, h2, h3, p {
+  text-wrap: pretty;
+}
+
+h1 {
+  margin: 0.15rem 0 0.45rem;
+  font-size: clamp(1.7rem, 6vw, 2.15rem);
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.kicker,
+.fremdrift h2,
+.kort h2,
+.nedtelling .etikett {
+  margin: 0;
+  color: var(--furu);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.antakelse,
+footer {
+  color: var(--dempet);
+}
+
+.antakelse {
+  margin: 0.35rem 0 0;
+}
+
+.forhandsvisning {
+  margin: 0.9rem 0 0;
+  padding: 0.45rem 0.7rem;
+  background: var(--beige);
+  border-radius: 0.5rem;
+}
+
+.fremdrift {
+  margin-top: 1.15rem;
+}
+
+.prosent {
+  margin: 0.1rem 0;
+  color: var(--furu);
+  font-size: clamp(3rem, 14vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+#fremdrift-etikett {
+  margin: 0 0 0.55rem;
+  font-size: 1.15rem;
+}
+
+progress {
+  --progress-bar-radius: 1e5px;
+  appearance: none;
+  border: 0 solid;
+  overflow: clip;
+  inline-size: 100%;
+  block-size: 0.85rem;
+  border-radius: var(--progress-bar-radius);
+  background: var(--beige);
+}
+
+progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress::-webkit-progress-value {
+  background: var(--furu);
+  border-radius: var(--progress-bar-radius);
+}
+
+progress::-moz-progress-bar {
+  background: var(--furu);
+  border-radius: var(--progress-bar-radius);
+}
+
+.nedtelling {
+  margin: 0.9rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.nedtelling .etikett {
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+.dusj {
+  margin: 0.4rem 0 1rem;
+  padding: 0.85rem 1rem;
+  background: var(--furu-lys);
+  border-left: 4px solid var(--furu);
+  border-radius: 0.5rem;
+}
+
+.kort-rad {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.kort,
+.dag,
+details {
+  background: var(--papir);
+  border: 1px solid var(--linje);
+  border-radius: 0.75rem;
+}
+
+.kort {
+  padding: 0.85rem 1rem 1rem;
+}
+
+#i-dag.idag {
+  background: var(--idag);
+  border-color: var(--furu);
+}
+
+.dag-navn {
+  margin: 0.1rem 0 0.35rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.merker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 0.4rem;
+}
+
+.merke {
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: var(--beige);
+  color: var(--furu);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.torketid {
+  margin: 0.15rem 0 0.45rem;
+  color: var(--furu);
+}
+
+#tidsplan {
+  margin-top: 1.45rem;
+}
+
+.tidslinje {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dag {
+  margin: 0 0 0.7rem;
+  padding: 0.8rem 0.9rem 0.35rem;
+  border-left: 4px solid var(--beige);
+  scroll-margin-top: 0.75rem;
+}
+
+.dag.torker:not(.idag) {
+  background: #f7f1e6;
+}
+
+.dag.idag {
+  background: var(--idag);
+  border-color: var(--furu);
+}
+
+.dag.ferdig:not(.idag) {
+  background: var(--ferdig);
+  border-left-color: #ddd4c6;
+  color: var(--dempet);
+}
+
+.dag h3 {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+.dag-hode {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.6rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dag-tall {
+  margin: 0.25rem 0 0.15rem;
+  color: var(--dempet);
+  font-size: 0.92rem;
+}
+
+.oppgaver,
+.kortliste,
+.sjekkliste {
+  list-style: none;
+  margin: 0.35rem 0 0.5rem;
+  padding: 0;
+}
+
+.oppgave {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--linje);
+}
+
+.oppgave-tekst {
+  flex: 1;
+  min-width: 0;
+}
+
+.tittel,
+.detalj,
+.meta,
+.tom,
+.alt-ferdig {
+  margin: 0;
+}
+
+.detalj,
+.meta {
+  margin-top: 0.15rem;
+  color: var(--dempet);
+}
+
+.detalj {
+  font-size: 0.98rem;
+}
+
+.tilstand {
+  flex: none;
+  margin-top: 0.15rem;
+  padding: 0.12rem 0.45rem;
+  border: 1px solid var(--linje);
+  border-radius: 0.35rem;
+  color: var(--dempet);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.tilstand.gjort {
+  border-color: var(--furu);
+  background: var(--furu);
+  color: #fffaf3;
+}
+
+.mer {
+  margin-top: 1.2rem;
+}
+
+details {
+  margin: 0.65rem 0;
+}
+
+summary {
+  padding: 0.9rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+details > p,
+details > ul,
+details > ol {
+  margin: 0 1rem 0.95rem;
+}
+
+.kortliste li,
+.sjekkliste li {
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--linje);
+}
+
+.kortliste li:first-child,
+.sjekkliste li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.kortliste .tittel,
+.sjekkliste .tittel {
+  font-weight: 600;
+}
+
+.sporsmal {
+  margin: 0 1rem 0.95rem;
+  padding-left: 1.25rem;
+}
+
+.sporsmal li {
+  margin: 0.45rem 0;
+}
+
+.sporsmal li:first-child {
+  margin-top: 0;
+}
+
+footer {
+  margin-top: 1.4rem;
+  font-size: 0.92rem;
+}
+
+footer p {
+  margin: 0.4rem 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--furu);
+  outline-offset: 2px;
+}
+
+@media (min-width: 42rem) {
+  .kort-rad {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (forced-colors: active) {
+  .dusj,
+  .dag.idag,
+  .merke,
+  .tilstand.gjort {
+    border: 1px solid CanvasText;
+  }
+
+  progress {
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+
+  progress::-webkit-progress-value {
+    background: Highlight;
+  }
+
+  progress::-moz-progress-bar {
+    background: Highlight;
+  }
+}
