@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4efe6">
+  <link rel="icon" href="data:,">
+  <title>Badet nede – plan til jul</title>
+  <meta name="description" content="Fremdrift for dusj og WC nede, 3. til 20. desember 2026.">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <a class="hopp" href="#tidsplan">Hopp til tidsplanen</a>
+  <div class="omslag">
+    <header class="topp">
+      <p class="kicker">Dusj og WC · 3.–20. desember 2026</p>
+      <h1>Badet nede – plan til jul</h1>
+      <p class="antakelse">Arbeidstid er mandag–fredag 17–22 og lørdag hele dagen, ikke søndag. Planen går ut fra at gulv og sluk er i orden (valg A).</p>
+    </header>
+    <main>
+      <p id="forhandsvisning" class="forhandsvisning" hidden></p>
+      <section class="fremdrift" aria-labelledby="fremdrift-overskrift">
+        <h2 id="fremdrift-overskrift">Fremdrift</h2>
+        <p class="prosent" id="fremdrift-prosent" aria-hidden="true">–</p>
+        <p id="fremdrift-etikett">Laster oppgaver …</p>
+        <progress id="fremdrift" max="100" value="0" aria-labelledby="fremdrift-etikett" hidden></progress>
+      </section>
+      <p class="nedtelling" id="nedtelling"><span class="etikett">Nedtelling</span> <span id="nedtelling-tall">Laster …</span></p>
+      <p class="dusj">Dusjen kan brukes fra mandag 21.12. Jotun krever 10 døgn herding etter siste strøk, som er planlagt torsdag 10.12. De 10 døgnene utløper søndag 20.12 cirka kl. 22.</p>
+      <div class="kort-rad">
+        <section class="kort" id="i-dag" aria-labelledby="i-dag-overskrift">
+          <h2 id="i-dag-overskrift">I dag</h2>
+          <div id="i-dag-innhold"><p>Laster …</p></div>
+        </section>
+        <section class="kort" id="neste" aria-labelledby="neste-overskrift">
+          <h2 id="neste-overskrift">Neste</h2>
+          <div id="neste-innhold"><p>Laster …</p></div>
+        </section>
+      </div>
+      <section id="tidsplan" aria-labelledby="tidsplan-overskrift">
+        <h2 id="tidsplan-overskrift">Tidsplan</h2>
+        <ol class="tidslinje" id="tidslinje"></ol>
+      </section>
+      <section class="mer" id="mer" aria-label="Mer om planen"></section>
+      <noscript><p>Tidsplanen lastes med JavaScript. Dusjdatoen over gjelder uansett.</p></noscript>
+    </main>
+    <footer>
+      <p id="oppdatert"></p>
+      <p>Tørketider gjelder ved 23 °C og 50 % RF; i kaldere eller fuktigere rom blir de lengre. Jotun krever minst +10 °C i underlag og luft og maks 70 % relativ luftfuktighet mens det påføres og tørker.</p>
+    </footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
