@@ -9,11 +9,11 @@
       "oppgaver": [
         {
           "id": "2026-12-03-1",
-          "tekst": "Dag: Book fagfolk, bestill varer\nRørlegger besøk 1 fre 4.12 dagtid og besøk 2 man 14. – ons 16.12. Elektriker før lørdag og besøk 2 samme uke som rørlegger. Spør om samsvarserklæring og sluttdokumentasjon. Sjekk åpningstid og lager for Fibo, Jotun og H760. Må bookes nå."
+          "tekst": "Dag: Book fagfolk, bestill varer\nRørlegger besøk 1 fre 4.12 dagtid og besøk 2 ons 16.12 (etter at gulvmalingen har vært brukbar 24 t). Elektriker før lørdag og besøk 2 tir 15.12. Spør om samsvarserklæring og sluttdokumentasjon. Sjekk åpningstid og lager for Jotun og H760."
         },
         {
           "id": "2026-12-03-2",
-          "tekst": "Kveld: Sjekk underlag og gulv, hent varer, varme på\nSjekk hva som er bak tapetet, mål fukt, ta bilder, velg gulv A eller B. Hent Fibo (72 timers hvile starter), Jotun-produkter, H760 og mansjetter. Lag testfuge med Fibo Seal. Varme og hygrometer på, loggfør temperatur og luftfuktighet. 17–22. Valg A, gulvet beholdes: membran eller belegg hel, fall mot sluk, sluk med mansjett, tettsjikt opp på veggen. Ta bilder. Da holder planen. Valg B, gulv må gjøres om: membran, sluk og mansjett legges av fagfolk. Herdetid må leses av produktets datablad; den er ikke funnet. Vegg og Fibo kan ikke ferdigstilles før gulvet er klart. 20.12 holder neppe for dusjbruk. Hell litt vann på gulvet og se at det renner mot sluket uten å bli stående. Det er et råd, ikke et krav fra kildene."
+          "tekst": "Kveld: Sjekk underlag og gulv, hent varer, varme på\nSjekk hva som er bak tapetet, mål fukt, ta bilder. Gulvet er tett vinyl og skal males med Trestjerner Gulvmaling Premium. Hent Jotun-produkter, H760 og mansjetter. Varme og hygrometer på, loggfør temperatur og luftfuktighet. Minst +10 °C og maks 70 % RF."
         }
       ]
     },
@@ -21,7 +21,7 @@
       "dato": "2026-12-04",
       "ukedag": "fredag",
       "tørker": false,
-      "tørketid": "H760 herder 24 t",
+      "tørketid": "Ingen tørketid",
       "oppgaver": [
         {
           "id": "2026-12-04-1",
@@ -29,7 +29,7 @@
         },
         {
           "id": "2026-12-04-2",
-          "tekst": "Kveld: Forsterkning, mansjetter, maskering\nSørg for feste bak der servantskapet skal henge. Skjær V-fuge, grunn, fyll med H760 og lim mansjetter. Fibo-nisjen: legg krysskubbing hvis veggen trenger det."
+          "tekst": "Kveld: Forsterkning og forberedelse\nSørg for feste bak der servantskapet skal henge. V-fuge, H760 og liming av mansjetter er flyttet til mandag 7.12, etter sliping. Litex-mansjetter og endeplugger er kjøpt."
         }
       ]
     },
@@ -37,11 +37,11 @@
       "dato": "2026-12-05",
       "ukedag": "lørdag",
       "tørker": false,
-      "tørketid": "Overmalbar etter 24 t",
+      "tørketid": "Sparkel tørker til mandag",
       "oppgaver": [
         {
           "id": "2026-12-05-1",
-          "tekst": "Sparkelrunde 1\nHjørnebeslag, papirremse, skruehull, skjøter, hjørner og gulvovergang med Våtromssparkel, inkludert østveggen. Kveld: sparkle høydeforskjell rundt mansjetter, etter at H760 har herdet 24 timer."
+          "tekst": "Sparkelrunde 1\nHelsparklet hele badet, også dusjnisjen. Lampe der speilet skal sitte er fjernet. Vask og dusj er fjernet, og rørene er plugget."
         }
       ]
     },
@@ -49,18 +49,18 @@
       "dato": "2026-12-06",
       "ukedag": "søndag",
       "tørker": true,
-      "tørketid": "Ingen arbeid, alt tørker. Sparkel og H760 tørker. Fibo ligger akklimatisert fra søndag kveld.",
+      "tørketid": "Ingen arbeid, alt tørker. Sparkel runde 1 tørker.",
       "oppgaver": []
     },
     {
       "dato": "2026-12-07",
       "ukedag": "mandag",
       "tørker": false,
-      "tørketid": "Forliming minst 4 t",
+      "tørketid": "H760 herder 24 t. Sparkel tørker til tirsdag.",
       "oppgaver": [
         {
           "id": "2026-12-07-1",
-          "tekst": "Kveld: Slip, rengjør, forliming. Fibo i nisjen\nSlip, støvsug og vask. Forliming 2:1 på alle vegger utenom Fibo-nisjen. Mens den tørker: Fibo sokkelprofil, bakvegg, sidevegger, hjørneprofiler og L-profiler med Fibo Seal."
+          "tekst": "Kveld: Slip runde 1, mansjetter og sparkel runde 2\nSlip, støvsug og tørk av. Skjær V-fuge rundt rørgjennomføringer, grunn, fyll med Bostik H760 og lim mansjetter. Litex er kjøpt; Jotun lister ArdexSRM og AquaPro som godkjente mansjetter, så sjekk med Jotun om Litex kan brukes. Sparkle runde 2 på veggene, også i dusjnisjen, men ikke over fersk H760. Sørg for feste bak servantskapet hvis det ikke er gjort."
         }
       ]
     },
@@ -68,11 +68,11 @@
       "dato": "2026-12-08",
       "ukedag": "tirsdag",
       "tørker": false,
-      "tørketid": "Tørk minst 12 t",
+      "tørketid": "Sparkel tørker til onsdag",
       "oppgaver": [
         {
           "id": "2026-12-08-1",
-          "tekst": "Kveld: Slett Vegg-tapet\nLim og sett opp banene, maks to av gangen. Kutt inn mot Fibo-profilen. Etter at overgangen er avklart med Jotun og Fibo."
+          "tekst": "Kveld: Sparkle rundt mansjetter, slip runde 2\nSparkle høydeforskjell rundt mansjetter etter at H760 har herdet 24 timer. Slip der runde 2 er tørr, støvsug og tørk av."
         }
       ]
     },
@@ -80,11 +80,11 @@
       "dato": "2026-12-09",
       "ukedag": "onsdag",
       "tørker": false,
-      "tørketid": "Tørk minst 12 t",
+      "tørketid": "Forliming minst 4 t",
       "oppgaver": [
         {
           "id": "2026-12-09-1",
-          "tekst": "Kveld: Grunning over tapetet. Fibo-finish\nNytt strøk Grunning/Lim, reparer kuttskader med ekstra strøk. Rest av Fibo: skjøter, profiler og gjennomføringer forsegles."
+          "tekst": "Kveld: Slip resten og forliming\nSlip resterende sparkel, støvsug og vask. Forliming med Grunning og lim fortynnet 2:1 på alle flater, også i dusjnisjen. Minst 4 t tørk. Minst +10 °C og maks 70 % RF."
         }
       ]
     },
@@ -92,11 +92,11 @@
       "dato": "2026-12-10",
       "ukedag": "torsdag",
       "tørker": false,
-      "tørketid": "10 døgn herding starter",
+      "tørketid": "Tørk minst 12 t",
       "oppgaver": [
         {
           "id": "2026-12-10-1",
-          "tekst": "Kveld: Siste strøk: to strøk LADY Aqua Matt\nStrøk 1 kl. 17, strøk 2 minst 4 timer senere, rundt kl. 21–22. Dette er kvelden som setter datoen. Ved slipp bruker dere fredag til strøk 2, og dusjen flyttes en dag."
+          "tekst": "Kveld: Slett Vegg-tapet J960V\nSett opp banene i ufortynnet Grunning og lim, kant i kant, maks to av gangen. 1 cm overlapping i innvendige hjørner. Ved gulvovergangen skal duken gå minst 25 mm ut på vinylen. Minst 12 t tørk."
         }
       ]
     },
@@ -104,11 +104,11 @@
       "dato": "2026-12-11",
       "ukedag": "fredag",
       "tørker": false,
-      "tørketid": "",
+      "tørketid": "Tørk minst 12 t",
       "oppgaver": [
         {
           "id": "2026-12-11-1",
-          "tekst": "Kveld: Overgang, rydd, kontroll\nFibo Seal mellom profil og tapet. Fjern maskering, rydd, kontroller kanter og kuttskader. Buffer om noe glipper."
+          "tekst": "Kveld: Grunning over tapetet\nNytt strøk ufortynnet Grunning og lim over tapetet. Grunning og senere LADY Aqua skal gå minst 3 mm under kanten på duken. Reparer kuttskader med ekstra strøk. Minst 12 t tørk."
         }
       ]
     },
@@ -116,11 +116,15 @@
       "dato": "2026-12-12",
       "ukedag": "lørdag",
       "tørker": false,
-      "tørketid": "",
+      "tørketid": "10 døgn herding starter etter siste strøk. Dusj fra tirsdag 22.12.",
       "oppgaver": [
         {
           "id": "2026-12-12-1",
-          "tekst": "Buffer og montering\nHeng servantskapet og speilet hvis Jotun godkjenner hull og festemidler i det malte systemet. Ellers buffer. Dusjglass og beslag: hull i Fibo forsegles med Fibo Seal."
+          "tekst": "Dag: Lever BerryAlloc til Megaflis Sandefjord\nLever tilbake platene, profiler, lister, skruer og fugemasse. Ta med kvittering 0000P13003000090833 (28.11). Kan også gjøres en ukedag når butikken er åpen, senest i dag."
+        },
+        {
+          "id": "2026-12-12-2",
+          "tekst": "To strøk LADY Aqua Matt\nStrøk 1 formiddag, strøk 2 minst 4 timer senere. Dette er dagen som setter dusjdatoen: 10 døgn uten vann starter etter siste strøk. Dusjen kan brukes fra tirsdag 22.12, med trygg margin onsdag 23.12. Ved slipp bruker dere mandag til strøk 2, og dusjen flyttes tilsvarende."
         }
       ]
     },
@@ -128,18 +132,18 @@
       "dato": "2026-12-13",
       "ukedag": "søndag",
       "tørker": true,
-      "tørketid": "Ingen arbeid",
+      "tørketid": "Ingen arbeid. LADY Aqua tørker.",
       "oppgaver": []
     },
     {
       "dato": "2026-12-14",
       "ukedag": "mandag",
       "tørker": false,
-      "tørketid": "",
+      "tørketid": "Gulvmaling brukbar etter 24 t, gjennomherdet etter 2 uker",
       "oppgaver": [
         {
           "id": "2026-12-14-1",
-          "tekst": "Dag: Rørlegger besøk 2\nToalett på plass, servant og kran tilkoblet, dusjarmatur, lekkasjesjekk. Spør Jotun om vanntest er greit før de 10 døgnene er over. Be om sluttdokumentasjon og FDV. Noen hjemme / gi tilgang."
+          "tekst": "Kveld: Mal gulvet\nVask vinylen med Trestjerner Gulvrens. 2 strøk Trestjerner Gulvmaling Premium, minst 4 t mellom, over +10 °C. Sjekk at boksen er Premium, ikke vanlig Gulvmaling. Rør godt, og sil om malingen har hinne. Tredje strøk i morgen hvis det trengs. Toalettet settes på først når malingen har vært brukbar i 24 t."
         }
       ]
     },
@@ -147,7 +151,7 @@
       "dato": "2026-12-15",
       "ukedag": "tirsdag",
       "tørker": false,
-      "tørketid": "Fibo Seal herder",
+      "tørketid": "Gulvmaling brukbar 24 t etter siste strøk",
       "oppgaver": [
         {
           "id": "2026-12-15-1",
@@ -155,7 +159,7 @@
         },
         {
           "id": "2026-12-15-2",
-          "tekst": "Kveld: Dusjglass\nMonter glassbeslag med forseglede hull. Sjekk leveringstid for glass nå."
+          "tekst": "Kveld: Evt. tredje strøk gulvmaling\nHvis to strøk holder, tørker gulvet, og det er brukbart fra i kveld. Hvis dere tar tredje strøk i kveld, er gulvet brukbart onsdag kveld, og rørleggeren flyttes til torsdag 17.12. Dusj (ca. 1400 kr) må være kjøpt før rørleggerbesøk 2."
         }
       ]
     },
@@ -163,11 +167,15 @@
       "dato": "2026-12-16",
       "ukedag": "onsdag",
       "tørker": false,
-      "tørketid": "",
+      "tørketid": "Ingen tørketid",
       "oppgaver": [
         {
           "id": "2026-12-16-1",
-          "tekst": "Reserve for fagfolk. Fuging og tilbehør\nDag: reservedag for rørlegger og elektriker. Kveld: fuger, toalettsete, knagger og tilbehør, uten skruer i våtsonen utenom det som er avklart. Noen hjemme / gi tilgang."
+          "tekst": "Dag: Rørlegger besøk 2\nToalett (limt Gustavsberg Nautic) på plass etter at gulvmalingen har vært brukbar i 24 t, servant og kran tilkoblet, dusjarmatur, lekkasjesjekk. Spør om vanntest er greit før de 10 døgnene er over. Be om sluttdokumentasjon og FDV. Noen hjemme / gi tilgang. Hvis tredje strøk ble tatt tirsdag kveld, flytt dette besøket til torsdag 17.12."
+        },
+        {
+          "id": "2026-12-16-2",
+          "tekst": "Kveld: Dusjglass, fuging og tilbehør\nMonter dusjglass og beslag. Fuger, toalettsete, knagger og tilbehør, uten skruer i våtsonen utenom det som er avklart med Jotun."
         }
       ]
     },
@@ -175,11 +183,11 @@
       "dato": "2026-12-17",
       "ukedag": "torsdag",
       "tørker": false,
-      "tørketid": "",
+      "tørketid": "Ingen tørketid",
       "oppgaver": [
         {
           "id": "2026-12-17-1",
-          "tekst": "Buffer\nUtbedring etter fagfolkene, siste kontroller."
+          "tekst": "Buffer og reserve for fagfolk\nUtbedring etter fagfolkene, rest av dusjglass og tilbehør. Reservedag hvis rørleggeren ble flyttet hit fordi gulvet trengte et tredje strøk."
         }
       ]
     },
@@ -187,11 +195,11 @@
       "dato": "2026-12-18",
       "ukedag": "fredag",
       "tørker": false,
-      "tørketid": "",
+      "tørketid": "Ingen tørketid",
       "oppgaver": [
         {
           "id": "2026-12-18-1",
-          "tekst": "Kveld: Rengjøring og dokumenter\nRengjør uten vann på de malte flatene. Samle bilder av hvert lag, kvitteringer, datablad, samsvarserklæring og FDV."
+          "tekst": "Kveld: Rengjøring og dokumenter\nRengjør uten vann på de malte veggene. Samle bilder av hvert lag, kvitteringer, datablad, samsvarserklæring og FDV."
         }
       ]
     },
@@ -199,11 +207,11 @@
       "dato": "2026-12-19",
       "ukedag": "lørdag",
       "tørker": false,
-      "tørketid": "",
+      "tørketid": "Ingen tørketid",
       "oppgaver": [
         {
           "id": "2026-12-19-1",
-          "tekst": "Siste arbeidsdag: buffer og finish\nRest av arbeid, sluttsjekk av hele badet."
+          "tekst": "Siste arbeidsdag: buffer og finish\nRest av arbeid, sluttsjekk av hele badet. Dusjen skal fortsatt ikke brukes; 10 døgn utløper tirsdag 22.12."
         }
       ]
     },
@@ -211,95 +219,95 @@
       "dato": "2026-12-20",
       "ukedag": "søndag",
       "tørker": true,
-      "tørketid": "Ingen arbeid. 10 døgn utløper cirka kl. 22. Trygg margin: dusj fra mandag 21.12.",
+      "tørketid": "Ingen arbeid. Fristen er i dag, men dusjen kan brukes først tirsdag 22.12, med trygg margin onsdag 23.12.",
       "oppgaver": []
     }
   ],
   "innkjop": [
     {
-      "vare": "Fibo veggpaneler til nisjen",
-      "status": "Skal hentes",
-      "innen": "Tor 3.12",
-      "merknad": "72 timer hvile. Antall: veggenes lengde delt på 0,6, to paneler i pakken. Sjekk panelhøyde mot takhøyde og at sokkelprofilen sitter 60 mm opp."
-    },
-    {
-      "vare": "Fibo Seal",
-      "status": "Ukjent",
-      "innen": "Tor 3.12",
-      "merknad": "Fibo: cirka en tube per tre pakker, pluss ekstra til overgang og gjennomføringer. Kun MS-polymer, ikke silikon."
-    },
-    {
-      "vare": "Fibo profiler og tilbehør",
-      "status": "Mangler",
-      "innen": "Tor 3.12",
-      "merknad": "Sokkelprofil, innvendig hjørneprofil, L-profil eller utvendig hjørneprofil, skruer 3,0 × 35, Wipes, Clean, fugekloss, Tapping Tool."
+      "vare": "BerryAlloc-plater, profiler, lister og fugemasse",
+      "status": "Skal leveres tilbake",
+      "innen": "Lør 12.12",
+      "merknad": "Megaflis Sandefjord. Ta med kvittering 0000P13003000090833 fra 28.11."
     },
     {
       "vare": "Jotun Slett Vegg for Våtrom (J960V)",
-      "status": "Skal hentes",
-      "innen": "Tor 3.12",
-      "merknad": "Beregn av veggareal og kjøp ekstra til kutt."
+      "status": "Kjøpt",
+      "innen": "Kjøpt",
+      "merknad": "To ruller à 15,5 m (31 m) fra Byggmakker."
+    },
+    {
+      "vare": "Jotun Våtromssparkel og Grunning og lim",
+      "status": "Kjøpt",
+      "innen": "Kjøpt",
+      "merknad": "Kjøpt sammen med øvrige Jotun-produkter."
     },
     {
       "vare": "LADY Aqua Matt",
-      "status": "Mangler",
-      "innen": "Tor 3.12",
-      "merknad": "To strøk, 8–10 m² per liter per strøk. Ekstra til reparasjoner."
+      "status": "Sjekk",
+      "innen": "Lør 12.12",
+      "merknad": "To strøk, 8–10 m² per liter per strøk. Sjekk om den er med i Jotun-kjøpet, og hvilken farge."
     },
     {
-      "vare": "Jotun Spesialvask og Spesial Wipes",
-      "status": "Mangler",
-      "innen": "Fre 4.12",
-      "merknad": "Rengjøring før maling."
+      "vare": "Trestjerner Gulvmaling Premium",
+      "status": "Sjekk",
+      "innen": "Man 14.12",
+      "merknad": "Har fra vaskerommet. Må være Premium; vanlig Gulvmaling er bare for tørre rom. Rør godt, og sil om den har hinne."
     },
     {
-      "vare": "Hjørnebeslag og papirremse",
-      "status": "Mangler",
-      "innen": "Fre 4.12",
-      "merknad": "Kun på gips."
+      "vare": "Trestjerner Gulvrens",
+      "status": "Sjekk",
+      "innen": "Man 14.12",
+      "merknad": "Til vask av vinylen før maling."
     },
     {
       "vare": "Bostik H760",
-      "status": "Mangler",
-      "innen": "Fre 4.12",
-      "merknad": "Rørgjennomføringer, mansjetter, overgang og skader opp til 10 mm."
-    },
-    {
-      "vare": "Rørmansjetter (AquaPro eller Ardex SRM)",
-      "status": "Mangler",
-      "innen": "Fre 4.12",
-      "merknad": "Én per gjennomføring. Antall avgjøres med rørleggeren."
-    },
-    {
-      "vare": "Verktøy",
       "status": "Sjekk",
-      "innen": "Tor–fre",
-      "merknad": "Langhåret rull og rull for slette flater, stiv plastsparkel med runde kanter, tapetkniv med nye tynne blader, sparkel og stålbrett, slipeblokk for vannbasert sparkel, maskeringstape, termometer og hygrometer, varmeovn og avfukter."
+      "innen": "Man 7.12",
+      "merknad": "Rørgjennomføringer, mansjetter og skader opp til 10 mm."
     },
     {
-      "vare": "Buffer",
-      "status": "Mangler",
-      "innen": "Tor 3.12",
-      "merknad": "Ekstra tapetbane, Fibo Seal-tube, grunning og maling til kuttskader og feilkutt."
+      "vare": "Rørmansjetter",
+      "status": "Kjøpt (Litex)",
+      "innen": "Kjøpt",
+      "merknad": "Jotun lister ArdexSRM og AquaPro som godkjente. Sjekk med Jotun om Litex kan brukes."
+    },
+    {
+      "vare": "Endeplugger til rør",
+      "status": "Kjøpt",
+      "innen": "Kjøpt",
+      "merknad": "Til vannrør og avløp."
+    },
+    {
+      "vare": "Dusj (armatur)",
+      "status": "Skal kjøpes",
+      "innen": "Før ons 16.12",
+      "merknad": "Planlagt til ca. 1400 kr. Må være kjøpt før rørleggerbesøk 2."
+    },
+    {
+      "vare": "Dusjglass og verktøy",
+      "status": "Sjekk",
+      "innen": "Ons 16.12",
+      "merknad": "Sjekk om glass er kjøpt og leveringstid før jul. Verktøy: langhåret rull, stiv plastsparkel med runde kanter, tapetkniv med nye blader, slipeblokk, maskeringstape, termometer og hygrometer."
     }
   ],
-  "innkjopMerknad": "Overslag ut fra antatte mål, cirka 22 m² vegg uten tak: forliming cirka 1,5 liter, lim og grunning til sammen cirka 10 liter, maling cirka 5 liter til to strøk. Mål opp faktisk areal. Ingen priser er oppgitt, siden jeg ikke har verifisert noen.",
+  "innkjopMerknad": "Overslag ut fra antatte mål, cirka 22 m² vegg uten tak: forliming cirka 1,5 liter, lim og grunning til sammen cirka 10 liter, maling cirka 5 liter til to strøk. Mål opp faktisk areal. Priser er bare tatt med der dere har oppgitt dem.",
   "fagfolk": [
     {
       "fag": "Rørlegger, besøk 1",
-      "hva": "Demontere toalett, plugge avløp, sjekke sluk og gjennomføringer, bekrefte rørposisjoner",
-      "naar": "Fre 4.12 dag, aldri senere enn man 7.12",
+      "hva": "Demontere toalett, plugge avløp, sjekke sluk og gjennomføringer, bekrefte rørposisjoner. Vask og dusj er senere tatt av, og rørene er plugget.",
+      "naar": "Fre 4.12 dag",
       "hjemme": "Noen hjemme eller gi tilgang"
     },
     {
       "fag": "Rørlegger, besøk 2",
-      "hva": "Montere toalett, servant, kran og dusjarmatur, sjekke tetthet, sluttdokumentasjon og FDV",
-      "naar": "Man 14. – ons 16.12 dag",
+      "hva": "Montere toalett (limt Gustavsberg Nautic) etter at gulvmalingen har vært brukbar i 24 t, servant, kran og dusjarmatur, sjekke tetthet, sluttdokumentasjon og FDV",
+      "naar": "Ons 16.12 dag. Hvis tredje strøk gulvmaling tas tir 15.12 kveld, flytt til tor 17.12.",
       "hjemme": "Noen hjemme eller gi tilgang"
     },
     {
       "fag": "Elektriker, besøk 1",
-      "hva": "Ledning og boks til speil og stikkontakter før sparkling",
+      "hva": "Ledning og boks til speil og stikkontakter før sparkling. Lampen der speilet skal sitte er fjernet; sørg for at ledningene er isolert eller at kursen er slått av.",
       "naar": "Tor 3. – fre 4.12 dag",
       "hjemme": "Noen hjemme eller gi tilgang"
     },
@@ -308,40 +316,67 @@
       "hva": "Koble og teste speil med lys, samsvarserklæring",
       "naar": "Tir 15.12 dag",
       "hjemme": "Noen hjemme eller gi tilgang"
-    },
-    {
-      "fag": "Våtromsbedrift (bare gulv B)",
-      "hva": "Membran, sluk og mansjett med dokumentasjon",
-      "naar": "Må bookes nå",
-      "hjemme": "Avtales"
     }
   ],
-  "fagfolkMerknad": "Fagrådet for våtrom skriver at elektrisk arbeid skal gjøres av autorisert elektriker og rørteknisk arbeid av rørlegger, og at du skal få sluttdokumentasjon/FDV og samsvarserklæring. Formidlingstjenesten bad-renovering.no skriver at membran og sluk også bør gjøres av fagfolk og at egeninnsats kan gi redusert erstatning. Sjekk med forsikringsselskapet.",
-  "sjekkCaption": "Status per 2. desember. Ingenting er gjort ennå.",
+  "fagfolkMerknad": "Fagrådet for våtrom skriver at elektrisk arbeid skal gjøres av autorisert elektriker og rørteknisk arbeid av rørlegger, og at du skal få sluttdokumentasjon/FDV og samsvarserklæring. Formidlingstjenesten bad-renovering.no skriver at membran og sluk også bør gjøres av fagfolk og at egeninnsats kan gi redusert erstatning. Sjekk med forsikringsselskapet. I dusjnisjen er én vegg mur og én er dusjmatte på sponplate. Jotun godkjenner ikke spon eller eksisterende dusjmatte som underlag; dere går for Jotun-systemet likevel. Ta bilder av hvert lag.",
+  "sjekkCaption": "Status per 6. desember.",
   "sjekkpunkter": [
-    { "tekst": "Underlag bak gammelt tapet er gips, puss eller betong, ikke våtromsspon", "naar": "tor 3.12" },
-    { "tekst": "Underlaget er fast og tørt, fukt målt", "naar": "tor 3.12" },
-    { "tekst": "Gulv: membran hel, fall mot sluk, sluk med mansjett, tettsjikt opp på veggen", "naar": "tor 3.12" },
-    { "tekst": "Temperatur minst 10 °C og RF maks 70 % loggført", "naar": "hver kveld" },
-    { "tekst": "Rørlegger har kontrollert sluk og gjennomføringer", "naar": "fre 4.12" },
-    { "tekst": "Mansjetter limt og H760 herdet 24 timer", "naar": "lør 5.12" },
-    { "tekst": "Fibo akklimatisert i 72 timer", "naar": "man 7.12" },
-    { "tekst": "Kuttskader i tapet reparert før maling", "naar": "ons 9.12" },
-    { "tekst": "Fibo-skjøter, profiler og gjennomføringer forseglet", "naar": "ons 9.12" },
-    { "tekst": "Samsvarserklæring og FDV mottatt", "naar": "tir 15. – fre 18.12" },
-    { "tekst": "Bilder av hvert lag, kvitteringer og datablad samlet", "naar": "løpende" }
+    {
+      "tekst": "Bilder tatt av underlaget i dusjnisjen: murvegg, og dusjmatte på sponplate, før Jotun-systemet legges",
+      "naar": "før man 7.12"
+    },
+    {
+      "tekst": "Gulv: tett vinyl som males med Trestjerner Gulvmaling Premium etter veggene",
+      "naar": "avklart"
+    },
+    {
+      "tekst": "Temperatur minst 10 °C og RF maks 70 % loggført",
+      "naar": "hver kveld"
+    },
+    {
+      "tekst": "Vask, dusj og lampe ved speil fjernet, rør plugget",
+      "naar": "lør 5.12"
+    },
+    {
+      "tekst": "Mansjetter limt med H760 og herdet 24 timer",
+      "naar": "man 7. – tir 8.12"
+    },
+    {
+      "tekst": "Sjekk med Jotun om Litex-mansjetter er godkjent, ellers bytt til ArdexSRM eller AquaPro",
+      "naar": "før man 7.12"
+    },
+    {
+      "tekst": "Kuttskader i tapet reparert før maling",
+      "naar": "fre 11.12"
+    },
+    {
+      "tekst": "Gulvmaling har vært brukbar i 24 t før toalettet settes på",
+      "naar": "før ons 16.12"
+    },
+    {
+      "tekst": "BerryAlloc levert tilbake til Megaflis, kvittering 0000P13003000090833",
+      "naar": "senest lør 12.12"
+    },
+    {
+      "tekst": "Samsvarserklæring og FDV mottatt",
+      "naar": "tir 15. – fre 18.12"
+    },
+    {
+      "tekst": "Bilder av hvert lag, kvitteringer og datablad samlet",
+      "naar": "løpende"
+    }
   ],
   "sporsmal": [
-    "Hva er under det gamle tapetet: gips, puss, betong, våtromsspon, kryssfiner eller OSB? Det avgjør om det må inn gipsplate.",
-    "Hva slags gulv er det: vinyl, flis eller membran? Er det sluk i dusjnisjen, og finnes dokumentasjon på membranen?",
-    "Finnes det et annet toalett i huset i 10 dager? Ellers settes det på plass fredag 11.12.",
-    "Hva slags fuge har dere kjøpt: MS-polymer (Fibo Seal) eller silikon?",
-    "Er Fibo-plater og Slett Vegg kjøpt eller bestilt, og hvor mange pakker og meter? Er LADY Aqua Matt kjøpt, og i hvilken farge?",
-    "Er dusjglass og dusjarmatur (rådusj) kjøpt, og hva er leveringstiden før jul?",
-    "Skal noen rør flyttes, eller bare byttes? Det avgjør rørleggeren før sparkling.",
+    "Er LADY Aqua Matt kjøpt, og i hvilken farge?",
+    "Er Bostik H760 kjøpt?",
+    "Har Jotun godkjent Litex-mansjettene, eller må de byttes til ArdexSRM eller AquaPro?",
+    "Er dusjglass kjøpt, og hva er leveringstiden før jul?",
+    "Er Trestjerner-boksen fra vaskerommet Premium, og er malingen i orden?",
+    "Hva er under det gamle tapetet i resten av rommet, utenom nisjen: gips, puss, betong eller spon?",
+    "Finnes dokumentasjon på vinylen eller membranen i dusjnisjen, og er det sluk der?",
     "Er strøm til speilet allerede på plass? Skal elektrikeren også ta spotter, LED-stripe eller stikkontakter?",
     "Furutaket: er det ferdig? Det er ikke med i denne planen.",
     "Fungerer avtrekk i badet? Det kreves i våtrom og hjelper tørkingen.",
-    "Til Jotun og Fibo: godkjent avslutning av Slett Vegg mot Fibo-profil. Hull og skruer gjennom det malte systemet (skap, speil, glassbeslag). Vanntest av rørlegger før 10 døgn. Fibos tid for herding av Fibo Seal før dusj. Og om kryssfiner eller OSB er godkjent underlag."
+    "Til Jotun: hull og skruer gjennom det malte systemet (skap, speil, glassbeslag), og om vanntest av rørlegger er greit før 10 døgn."
   ]
 }
