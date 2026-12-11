@@ -91,14 +91,9 @@
     {
       "dato": "2026-12-10",
       "ukedag": "torsdag",
-      "tørker": false,
-      "tørketid": "Tørk minst 12 t",
-      "oppgaver": [
-        {
-          "id": "2026-12-10-1",
-          "tekst": "Kveld: Slett Vegg-tapet J960V\nSett opp banene i ufortynnet Grunning og lim, kant i kant, maks to av gangen. 1 cm overlapping i innvendige hjørner. Ved gulvovergangen skal duken gå minst 25 mm ut på vinylen. Minst 12 t tørk."
-        }
-      ]
+      "tørker": true,
+      "tørketid": "Opptatt – ingen arbeid. Forlimingen tørker.",
+      "oppgaver": []
     },
     {
       "dato": "2026-12-11",
@@ -108,7 +103,7 @@
       "oppgaver": [
         {
           "id": "2026-12-11-1",
-          "tekst": "Kveld: Grunning over tapetet\nNytt strøk ufortynnet Grunning og lim over tapetet. Grunning og senere LADY Aqua skal gå minst 3 mm under kanten på duken. Reparer kuttskader med ekstra strøk. Minst 12 t tørk."
+          "tekst": "Kveld: Slett Vegg-tapet J960V\nSett opp banene i ufortynnet Grunning og lim, kant i kant, maks to av gangen. 1 cm overlapping i innvendige hjørner. Ved gulvovergangen skal duken gå minst 25 mm ut på vinylen. Minst 12 t tørk."
         }
       ]
     },
@@ -116,15 +111,15 @@
       "dato": "2026-12-12",
       "ukedag": "lørdag",
       "tørker": false,
-      "tørketid": "10 døgn herding starter etter siste strøk. Dusj fra tirsdag 22.12.",
+      "tørketid": "Grunning og lim over tapet tørker minst 12 t",
       "oppgaver": [
         {
           "id": "2026-12-12-1",
-          "tekst": "Dag: Lever BerryAlloc til Megaflis Sandefjord\nLever tilbake platene, profiler, lister, skruer og fugemasse. Ta med kvittering 0000P13003000090833 (28.11). Kan også gjøres en ukedag når butikken er åpen, senest i dag."
+          "tekst": "Dag: Lever BerryAlloc til Megaflis Sandefjord\nLever tilbake platene, profiler, lister, skruer og fugemasse. Ta med kvittering 0000P13003000090833 (28.11)."
         },
         {
           "id": "2026-12-12-2",
-          "tekst": "To strøk LADY Aqua Matt\nStrøk 1 formiddag, strøk 2 minst 4 timer senere. Dette er dagen som setter dusjdatoen: 10 døgn uten vann starter etter siste strøk. Dusjen kan brukes fra tirsdag 22.12, med trygg margin onsdag 23.12. Ved slipp bruker dere mandag til strøk 2, og dusjen flyttes tilsvarende."
+          "tekst": "Grunning og lim over tapetet\nEtt ufortynnet strøk Grunning og lim over tapeten etter at tapeten har tørket minst 12 timer. Grunning og senere LADY Aqua skal gå minst 3 mm under kanten på duken. Reparer kuttskader med ekstra strøk. Minst 12 t tørk."
         }
       ]
     },
@@ -132,18 +127,18 @@
       "dato": "2026-12-13",
       "ukedag": "søndag",
       "tørker": true,
-      "tørketid": "Ingen arbeid. LADY Aqua tørker.",
+      "tørketid": "Ingen arbeid. Grunning og lim tørker.",
       "oppgaver": []
     },
     {
       "dato": "2026-12-14",
       "ukedag": "mandag",
       "tørker": false,
-      "tørketid": "Gulvmaling brukbar etter 24 t, gjennomherdet etter 2 uker",
+      "tørketid": "10 døgn herding starter etter siste strøk. Dusj fra torsdag 24.12.",
       "oppgaver": [
         {
           "id": "2026-12-14-1",
-          "tekst": "Kveld: Mal gulvet\nVask vinylen med Trestjerner Gulvrens. 2 strøk Trestjerner Gulvmaling Premium, minst 4 t mellom, over +10 °C. Sjekk at boksen er Premium, ikke vanlig Gulvmaling. Rør godt, og sil om malingen har hinne. Tredje strøk i morgen hvis det trengs. Toalettet settes på først når malingen har vært brukbar i 24 t."
+          "tekst": "Kveld: To strøk LADY Aqua Matt\nStrøk 1 tidlig kveld (f.eks. kl. 17) og strøk 2 minst 4 timer senere (f.eks. kl. 21). Dette er dagen som setter dusjdatoen: 10 døgn uten vann starter etter siste strøk, så dusjen kan brukes fra torsdag 24.12 (julaften)."
         }
       ]
     },
@@ -151,7 +146,7 @@
       "dato": "2026-12-15",
       "ukedag": "tirsdag",
       "tørker": false,
-      "tørketid": "Gulvmaling brukbar 24 t etter siste strøk",
+      "tørketid": "Gulvmaling brukbar etter 24 t, gjennomherdet etter 2 uker",
       "oppgaver": [
         {
           "id": "2026-12-15-1",
@@ -159,7 +154,7 @@
         },
         {
           "id": "2026-12-15-2",
-          "tekst": "Kveld: Evt. tredje strøk gulvmaling\nHvis to strøk holder, tørker gulvet, og det er brukbart fra i kveld. Hvis dere tar tredje strøk i kveld, er gulvet brukbart onsdag kveld, og rørleggeren flyttes til torsdag 17.12. Dusj (ca. 1400 kr) må være kjøpt før rørleggerbesøk 2."
+          "tekst": "Kveld: Mal gulvet\nVask vinylen med Trestjerner Gulvrens. 2 strøk Trestjerner Gulvmaling Premium, minst 4 t mellom, over +10 °C. Sjekk at boksen er Premium, ikke vanlig Gulvmaling. Rør godt, og sil om malingen har hinne. Toalettet settes på først når malingen har vært brukbar i 24 t."
         }
       ]
     },
@@ -167,15 +162,11 @@
       "dato": "2026-12-16",
       "ukedag": "onsdag",
       "tørker": false,
-      "tørketid": "Ingen tørketid",
+      "tørketid": "Gulvmaling brukbar 24 t etter siste strøk",
       "oppgaver": [
         {
           "id": "2026-12-16-1",
-          "tekst": "Dag: Rørlegger besøk 2\nToalett (limt Gustavsberg Nautic) på plass etter at gulvmalingen har vært brukbar i 24 t, servant og kran tilkoblet, dusjarmatur, lekkasjesjekk. Spør om vanntest er greit før de 10 døgnene er over. Be om sluttdokumentasjon og FDV. Noen hjemme / gi tilgang. Hvis tredje strøk ble tatt tirsdag kveld, flytt dette besøket til torsdag 17.12."
-        },
-        {
-          "id": "2026-12-16-2",
-          "tekst": "Kveld: Dusjglass, fuging og tilbehør\nMonter dusjglass og beslag. Fuger, toalettsete, knagger og tilbehør, uten skruer i våtsonen utenom det som er avklart med Jotun."
+          "tekst": "Kveld: Gulvet herder / evt. tredje strøk gulvmaling\nHvis to strøk holder, er gulvet brukbart fra i kveld og klart for rørlegger torsdag. Tar dere tredje strøk i kveld, er gulvet brukbart torsdag kveld, og rørleggeren flyttes til fredag 18.12. Dusj (ca. 1400 kr) må være kjøpt før rørleggerbesøk 2."
         }
       ]
     },
@@ -187,7 +178,11 @@
       "oppgaver": [
         {
           "id": "2026-12-17-1",
-          "tekst": "Buffer og reserve for fagfolk\nUtbedring etter fagfolkene, rest av dusjglass og tilbehør. Reservedag hvis rørleggeren ble flyttet hit fordi gulvet trengte et tredje strøk."
+          "tekst": "Dag: Rørlegger besøk 2\nToalett (limt Gustavsberg Nautic) på plass etter at gulvmalingen har vært brukbar i 24 t, servant og kran tilkoblet, dusjarmatur, lekkasjesjekk. Spør om vanntest er greit før de 10 døgnene er over. Be om sluttdokumentasjon og FDV. Noen hjemme / gi tilgang. Hvis tredje strøk ble tatt onsdag kveld, flytt dette besøket til fredag 18.12."
+        },
+        {
+          "id": "2026-12-17-2",
+          "tekst": "Kveld: Dusjglass, fuging og tilbehør\nMonter dusjglass og beslag. Fuger, toalettsete, knagger og tilbehør, uten skruer i våtsonen utenom det som er avklart med Jotun."
         }
       ]
     },
@@ -199,7 +194,7 @@
       "oppgaver": [
         {
           "id": "2026-12-18-1",
-          "tekst": "Kveld: Rengjøring og dokumenter\nRengjør uten vann på de malte veggene. Samle bilder av hvert lag, kvitteringer, datablad, samsvarserklæring og FDV."
+          "tekst": "Kveld: Rengjøring, reserve og dokumenter\nReservedag for rørlegger hvis gulvet trengte et tredje strøk. Rengjør uten vann på de malte veggene. Samle bilder av hvert lag, kvitteringer, datablad, samsvarserklæring og FDV."
         }
       ]
     },
@@ -211,7 +206,7 @@
       "oppgaver": [
         {
           "id": "2026-12-19-1",
-          "tekst": "Siste arbeidsdag: buffer og finish\nRest av arbeid, sluttsjekk av hele badet. Dusjen skal fortsatt ikke brukes; 10 døgn utløper tirsdag 22.12."
+          "tekst": "Siste arbeidsdag: buffer og finish\nRest av arbeid, sluttsjekk av hele badet. Dusjen skal fortsatt ikke brukes; 10 døgn utløper torsdag 24.12."
         }
       ]
     },
@@ -219,7 +214,7 @@
       "dato": "2026-12-20",
       "ukedag": "søndag",
       "tørker": true,
-      "tørketid": "Ingen arbeid. Fristen er i dag, men dusjen kan brukes først tirsdag 22.12, med trygg margin onsdag 23.12.",
+      "tørketid": "Ingen arbeid. Fristen er i dag, men dusjen kan brukes først torsdag 24.12 (julaften).",
       "oppgaver": []
     }
   ],
@@ -245,19 +240,19 @@
     {
       "vare": "LADY Aqua Matt",
       "status": "Sjekk",
-      "innen": "Lør 12.12",
+      "innen": "Man 14.12",
       "merknad": "To strøk, 8–10 m² per liter per strøk. Sjekk om den er med i Jotun-kjøpet, og hvilken farge."
     },
     {
       "vare": "Trestjerner Gulvmaling Premium",
       "status": "Sjekk",
-      "innen": "Man 14.12",
+      "innen": "Tir 15.12",
       "merknad": "Har fra vaskerommet. Må være Premium; vanlig Gulvmaling er bare for tørre rom. Rør godt, og sil om den har hinne."
     },
     {
       "vare": "Trestjerner Gulvrens",
       "status": "Sjekk",
-      "innen": "Man 14.12",
+      "innen": "Tir 15.12",
       "merknad": "Til vask av vinylen før maling."
     },
     {
@@ -270,7 +265,7 @@
       "vare": "Rørmansjetter",
       "status": "Kjøpt (Litex)",
       "innen": "Kjøpt",
-      "merknad": "Jotun lister ArdexSRM og AquaPro som godkjente. Sjekk med Jotun om Litex kan brukes."
+      "merknad": "Avklart med Jotun og montert."
     },
     {
       "vare": "Endeplugger til rør",
@@ -281,13 +276,13 @@
     {
       "vare": "Dusj (armatur)",
       "status": "Skal kjøpes",
-      "innen": "Før ons 16.12",
+      "innen": "Før tor 17.12",
       "merknad": "Planlagt til ca. 1400 kr. Må være kjøpt før rørleggerbesøk 2."
     },
     {
       "vare": "Dusjglass og verktøy",
       "status": "Sjekk",
-      "innen": "Ons 16.12",
+      "innen": "Tor 17.12",
       "merknad": "Sjekk om glass er kjøpt og leveringstid før jul. Verktøy: langhåret rull, stiv plastsparkel med runde kanter, tapetkniv med nye blader, slipeblokk, maskeringstape, termometer og hygrometer."
     }
   ],
@@ -302,7 +297,7 @@
     {
       "fag": "Rørlegger, besøk 2",
       "hva": "Montere toalett (limt Gustavsberg Nautic) etter at gulvmalingen har vært brukbar i 24 t, servant, kran og dusjarmatur, sjekke tetthet, sluttdokumentasjon og FDV",
-      "naar": "Ons 16.12 dag. Hvis tredje strøk gulvmaling tas tir 15.12 kveld, flytt til tor 17.12.",
+      "naar": "Tor 17.12 dag. Hvis tredje strøk gulvmaling tas ons 16.12 kveld, flytt til fre 18.12.",
       "hjemme": "Noen hjemme eller gi tilgang"
     },
     {
@@ -319,7 +314,7 @@
     }
   ],
   "fagfolkMerknad": "Fagrådet for våtrom skriver at elektrisk arbeid skal gjøres av autorisert elektriker og rørteknisk arbeid av rørlegger, og at du skal få sluttdokumentasjon/FDV og samsvarserklæring. Formidlingstjenesten bad-renovering.no skriver at membran og sluk også bør gjøres av fagfolk og at egeninnsats kan gi redusert erstatning. Sjekk med forsikringsselskapet. I dusjnisjen er én vegg mur og én er dusjmatte på sponplate. Jotun godkjenner ikke spon eller eksisterende dusjmatte som underlag; dere går for Jotun-systemet likevel. Ta bilder av hvert lag.",
-  "sjekkCaption": "Status per 6. desember.",
+  "sjekkCaption": "Status per 12. desember.",
   "sjekkpunkter": [
     {
       "tekst": "Bilder tatt av underlaget i dusjnisjen: murvegg, og dusjmatte på sponplate, før Jotun-systemet legges",
@@ -347,11 +342,11 @@
     },
     {
       "tekst": "Kuttskader i tapet reparert før maling",
-      "naar": "fre 11.12"
+      "naar": "lør 12.12"
     },
     {
       "tekst": "Gulvmaling har vært brukbar i 24 t før toalettet settes på",
-      "naar": "før ons 16.12"
+      "naar": "før tor 17.12"
     },
     {
       "tekst": "BerryAlloc levert tilbake til Megaflis, kvittering 0000P13003000090833",
@@ -369,7 +364,6 @@
   "sporsmal": [
     "Er LADY Aqua Matt kjøpt, og i hvilken farge?",
     "Er Bostik H760 kjøpt?",
-    "Har Jotun godkjent Litex-mansjettene, eller må de byttes til ArdexSRM eller AquaPro?",
     "Er dusjglass kjøpt, og hva er leveringstiden før jul?",
     "Er Trestjerner-boksen fra vaskerommet Premium, og er malingen i orden?",
     "Hva er under det gamle tapetet i resten av rommet, utenom nisjen: gips, puss, betong eller spon?",
