@@ -221,9 +221,9 @@
   "innkjop": [
     {
       "vare": "BerryAlloc-plater, profiler, lister og fugemasse",
-      "status": "Skal leveres tilbake",
-      "innen": "Lør 12.12",
-      "merknad": "Megaflis Sandefjord. Ta med kvittering 0000P13003000090833 fra 28.11."
+      "status": "Levert tilbake",
+      "innen": "Levert lør 12.12",
+      "merknad": "Levert tilbake til Megaflis Sandefjord 12.12, kvittering 0000P13003000091056. Alle seks BerryAlloc-linjene fra kvittering 0000P13003000090833 (28.11) er kreditert, til sammen 20 394,36 kr."
     },
     {
       "vare": "Jotun Slett Vegg for Våtrom (J960V)",
@@ -275,15 +275,15 @@
     },
     {
       "vare": "Dusj (armatur)",
-      "status": "Skal kjøpes",
-      "innen": "Før tor 17.12",
-      "merknad": "Planlagt til ca. 1400 kr. Må være kjøpt før rørleggerbesøk 2."
+      "status": "Kjøpt",
+      "innen": "Kjøpt",
+      "merknad": "Celeste Stoke 250 dusjsett i krom med dusjtermostat, 1 999,00 kr (Megaflis 12.12, kvittering 0000P13003000091056)."
     },
     {
       "vare": "Dusjglass og verktøy",
-      "status": "Sjekk",
-      "innen": "Tor 17.12",
-      "merknad": "Sjekk om glass er kjøpt og leveringstid før jul. Verktøy: langhåret rull, stiv plastsparkel med runde kanter, tapetkniv med nye blader, slipeblokk, maskeringstape, termometer og hygrometer."
+      "status": "Kjøpt",
+      "innen": "Kjøpt",
+      "merknad": "Dusjvegg: Celeste dobbel nisjedør 5 mm, 80–85 × 190 cm, med sikkerhetsfolie, krom, 2 599,00 kr (Megaflis 12.12). Verktøy: langhåret rull, stiv plastsparkel med runde kanter, tapetkniv med nye blader, slipeblokk, maskeringstape, termometer og hygrometer."
     }
   ],
   "innkjopMerknad": "Overslag ut fra antatte mål, cirka 22 m² vegg uten tak: forliming cirka 1,5 liter, lim og grunning til sammen cirka 10 liter, maling cirka 5 liter til to strøk. Mål opp faktisk areal. Priser er bare tatt med der dere har oppgitt dem.",
@@ -364,7 +364,6 @@
   "sporsmal": [
     "Er LADY Aqua Matt kjøpt, og i hvilken farge?",
     "Er Bostik H760 kjøpt?",
-    "Er dusjglass kjøpt, og hva er leveringstiden før jul?",
     "Er Trestjerner-boksen fra vaskerommet Premium, og er malingen i orden?",
     "Hva er under det gamle tapetet i resten av rommet, utenom nisjen: gips, puss, betong eller spon?",
     "Finnes dokumentasjon på vinylen eller membranen i dusjnisjen, og er det sluk der?",
