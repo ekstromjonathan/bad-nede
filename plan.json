@@ -163,11 +163,11 @@
       "dato": "2026-12-16",
       "ukedag": "onsdag",
       "tørker": false,
-      "tørketid": "Gulvmaling brukbar 24 t etter siste strøk",
+      "tørketid": "Gulvmaling herder",
       "oppgaver": [
         {
           "id": "2026-12-16-1",
-          "tekst": "Kveld: Gulvet herder / evt. tredje strøk gulvmaling\nHvis to strøk holder, er gulvet brukbart fra i kveld og klart for rørlegger torsdag. Tar dere tredje strøk i kveld, er gulvet brukbart torsdag kveld, og rørleggeren flyttes til fredag 18.12. Dusj (ca. 1400 kr) må være kjøpt før rørleggerbesøk 2."
+          "tekst": "Kveld: Dusjvegg og tilbehør\nMonter Celeste dobbel nisjedør og beslag, knagger og håndtak. Hull og skruer gjennom det malte systemet skal tettes med våtromsfugemasse, og bor helst ikke i selve dusjsonen. Dusjen skal ikke brukes før 24.12."
         }
       ]
     },
@@ -179,11 +179,7 @@
       "oppgaver": [
         {
           "id": "2026-12-17-1",
-          "tekst": "Dag: Rørlegger besøk 2\nToalett (limt Gustavsberg Nautic) på plass etter at gulvmalingen har vært brukbar i 24 t, servant og kran tilkoblet, dusjarmatur, lekkasjesjekk. Spør om vanntest er greit før de 10 døgnene er over. Be om sluttdokumentasjon og FDV. Noen hjemme / gi tilgang. Hvis tredje strøk ble tatt onsdag kveld, flytt dette besøket til fredag 18.12."
-        },
-        {
-          "id": "2026-12-17-2",
-          "tekst": "Kveld: Dusjglass, fuging og tilbehør\nMonter dusjglass og beslag. Fuger, toalettsete, knagger og tilbehør, uten skruer i våtsonen utenom det som er avklart med Jotun."
+          "tekst": "Buffer\nRest av dusjvegg og tilbehør, flikking. Sett frem alt rørleggeren trenger til i morgen tidlig: toalett, servant, servantskap, kran, ventil og dusjsett."
         }
       ]
     },
@@ -194,8 +190,12 @@
       "tørketid": "Ingen tørketid",
       "oppgaver": [
         {
+          "id": "2026-12-18-0",
+          "tekst": "Morgen: Rørlegger besøk 2\nMonterer toalett (limt Gustavsberg Nautic) og servant med kran. Avklar om han også tar dusjsettet (Celeste Stoke 250). Lekkasjesjekk, be om sluttdokumentasjon og FDV. Noen hjemme / gi tilgang."
+        },
+        {
           "id": "2026-12-18-1",
-          "tekst": "Kveld: Rengjøring, reserve og dokumenter\nReservedag for rørlegger hvis gulvet trengte et tredje strøk. Rengjør uten vann på de malte veggene. Samle bilder av hvert lag, kvitteringer, datablad, samsvarserklæring og FDV."
+          "tekst": "Kveld: Rengjøring og dokumenter\nRengjør uten vann på de malte veggene. Samle bilder av hvert lag, kvitteringer, datablad og FDV."
         }
       ]
     },
@@ -297,8 +297,8 @@
     },
     {
       "fag": "Rørlegger, besøk 2",
-      "hva": "Montere toalett (limt Gustavsberg Nautic) etter at gulvmalingen har vært brukbar i 24 t, servant, kran og dusjarmatur, sjekke tetthet, sluttdokumentasjon og FDV",
-      "naar": "Tor 17.12 dag. Hvis tredje strøk gulvmaling tas ons 16.12 kveld, flytt til fre 18.12.",
+      "hva": "Montere toalett (limt Gustavsberg Nautic) og servant med kran. Avklar dusjsettet. Lekkasjesjekk, sluttdokumentasjon og FDV.",
+      "naar": "Fre 18.12 morgen (booket)",
       "hjemme": "Noen hjemme eller gi tilgang"
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "tekst": "Gulvmaling har vært brukbar i 24 t før toalettet settes på",
-      "naar": "før tor 17.12"
+      "naar": "før fre 18.12"
     },
     {
       "tekst": "BerryAlloc levert tilbake til Megaflis, kvittering 0000P13003000090833",
