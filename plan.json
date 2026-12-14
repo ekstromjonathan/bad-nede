@@ -143,7 +143,7 @@
       "oppgaver": [
         {
           "id": "2026-12-14-1",
-          "tekst": "Kveld: Strøk 2 LADY Aqua Matt\nAndre og siste strøk på veggene (gulvet har tørket over 24 t etter strøk 1, så det tåler å gå forsiktig på). Vent med strøk 2 på gulvet til etter elektrikeren tirsdag dagtid. 10 døgn uten vann starter etter siste strøk, så dusjen kan brukes fra torsdag 24.12 (julaften)."
+          "tekst": "Kveld: Strøk 2 LADY Aqua Matt og strøk 2 gulvmaling\nVeggene har fått andre og siste strøk, og gulvet sitt andre strøk. 10 døgn uten vann på veggene teller fra i kveld, så dusjen kan brukes fra torsdag 24.12."
         }
       ]
     },
@@ -151,15 +151,11 @@
       "dato": "2026-12-15",
       "ukedag": "tirsdag",
       "tørker": false,
-      "tørketid": "Gulvmaling brukbar etter 24 t, gjennomherdet etter 2 uker",
+      "tørketid": "Gulvmaling brukbar 24 t etter siste strøk, overmalbar etter min. 8 t",
       "oppgaver": [
         {
-          "id": "2026-12-15-1",
-          "tekst": "Dag: Elektriker besøk 2\nSpeil med lys tilkoblet og testet, stikkontakter. Be om samsvarserklæring. Noen hjemme / gi tilgang."
-        },
-        {
           "id": "2026-12-15-2",
-          "tekst": "Kveld: Strøk 2 (og evt. strøk 3) gulvmaling\nNår elektrikeren er ferdig: legg strøk 2 med Trestjerner Gulvmaling Premium, og eventuelt strøk 3 minst 4 timer senere (over +10 °C). Toalettet settes på først når malingen har vært brukbar i 24 t."
+          "tekst": "Kveld: Evt. strøk 3 gulvmaling\nSer gulvet dekkende og jevnt ut, er det brukbart fra sent i kveld. Hvis ikke, ta strøk 3 i kveld (vanlig TreStjerner Gulvmaling er overmalbar etter 8 t). Speilet klipses på selv, ingen elektriker trengs."
         }
       ]
     },
@@ -310,16 +306,10 @@
       "hva": "Ledning og boks til speil og stikkontakter før sparkling. Lampen der speilet skal sitte er fjernet; sørg for at ledningene er isolert eller at kursen er slått av.",
       "naar": "Tor 3. – fre 4.12 dag",
       "hjemme": "Noen hjemme eller gi tilgang"
-    },
-    {
-      "fag": "Elektriker, besøk 2",
-      "hva": "Koble og teste speil med lys, samsvarserklæring",
-      "naar": "Tir 15.12 dag",
-      "hjemme": "Noen hjemme eller gi tilgang"
     }
   ],
   "fagfolkMerknad": "Fagrådet for våtrom skriver at elektrisk arbeid skal gjøres av autorisert elektriker og rørteknisk arbeid av rørlegger, og at du skal få sluttdokumentasjon/FDV og samsvarserklæring. Formidlingstjenesten bad-renovering.no skriver at membran og sluk også bør gjøres av fagfolk og at egeninnsats kan gi redusert erstatning. Sjekk med forsikringsselskapet. I dusjnisjen er én vegg mur og én er dusjmatte på sponplate. Jotun godkjenner ikke spon eller eksisterende dusjmatte som underlag; dere går for Jotun-systemet likevel. Ta bilder av hvert lag.",
-  "sjekkCaption": "Status per 13. desember.",
+  "sjekkCaption": "Status per 14. desember.",
   "sjekkpunkter": [
     {
       "tekst": "Bilder tatt av underlaget i dusjnisjen: murvegg, og dusjmatte på sponplate, før Jotun-systemet legges",
