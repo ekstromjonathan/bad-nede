@@ -154,6 +154,10 @@
       "tørketid": "Gulvmaling brukbar 24 t etter siste strøk, overmalbar etter min. 8 t",
       "oppgaver": [
         {
+          "id": "2026-12-15-1",
+          "tekst": "Dag: Lister satt opp, skap og servant pakket ut\nListene er montert. Servantskap og servant er pakket ut og klare til rørleggeren fredag."
+        },
+        {
           "id": "2026-12-15-2",
           "tekst": "Kveld: Evt. strøk 3 gulvmaling\nSer gulvet dekkende og jevnt ut, er det brukbart fra sent i kveld. Hvis ikke, ta strøk 3 i kveld (vanlig TreStjerner Gulvmaling er overmalbar etter 8 t). Speilet klipses på selv, ingen elektriker trengs."
         }
