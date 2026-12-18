@@ -151,39 +151,30 @@
       "dato": "2026-12-15",
       "ukedag": "tirsdag",
       "tørker": false,
-      "tørketid": "Gulvmaling brukbar 24 t etter siste strøk, overmalbar etter min. 8 t",
+      "tørketid": "Ingen tørketid",
       "oppgaver": [
         {
           "id": "2026-12-15-1",
           "tekst": "Dag: Lister satt opp, skap og servant pakket ut\nListene er montert. Servantskap og servant er pakket ut og klare til rørleggeren fredag."
-        },
-        {
-          "id": "2026-12-15-2",
-          "tekst": "Kveld: Evt. strøk 3 gulvmaling\nSer gulvet dekkende og jevnt ut, er det brukbart fra sent i kveld. Hvis ikke, ta strøk 3 i kveld (vanlig TreStjerner Gulvmaling er overmalbar etter 8 t). Speilet klipses på selv, ingen elektriker trengs."
         }
       ]
     },
     {
       "dato": "2026-12-16",
       "ukedag": "onsdag",
-      "tørker": false,
-      "tørketid": "Gulvmaling herder",
-      "oppgaver": [
-        {
-          "id": "2026-12-16-1",
-          "tekst": "Kveld: Dusjvegg og tilbehør\nMonter Celeste dobbel nisjedør og beslag, knagger og håndtak. Hull og skruer gjennom det malte systemet skal tettes med våtromsfugemasse, og bor helst ikke i selve dusjsonen. Dusjen skal ikke brukes før 24.12."
-        }
-      ]
+      "tørker": true,
+      "tørketid": "Ingen arbeid.",
+      "oppgaver": []
     },
     {
       "dato": "2026-12-17",
       "ukedag": "torsdag",
       "tørker": false,
-      "tørketid": "Ingen tørketid",
+      "tørketid": "Gulvmaling brukbar 24 t etter maling (fra fredag kveld). Unngå vask og tildekking i 2 uker.",
       "oppgaver": [
         {
           "id": "2026-12-17-1",
-          "tekst": "Buffer\nRest av dusjvegg og tilbehør, flikking. Sett frem alt rørleggeren trenger til i morgen tidlig: toalett, servant, servantskap, kran, ventil og dusjsett."
+          "tekst": "Kveld: Gulvmaling\nGulvet malt torsdag kveld. Vanlig TreStjerner Gulvmaling er brukbar etter 24 timer (fra fredag kveld), og bør ikke vaskes, dekkes til eller utsettes for skyving de neste 2 ukene."
         }
       ]
     },
@@ -191,15 +182,15 @@
       "dato": "2026-12-18",
       "ukedag": "fredag",
       "tørker": false,
-      "tørketid": "Ingen tørketid",
+      "tørketid": "Gulvmaling brukbar fra i kveld (24 t). Vegger herder til 24.12.",
       "oppgaver": [
         {
           "id": "2026-12-18-0",
-          "tekst": "Morgen: Rørlegger besøk 2\nMonterer toalett (limt Gustavsberg Nautic) og servant med kran. Avklar om han også tar dusjsettet (Celeste Stoke 250). Lekkasjesjekk, be om sluttdokumentasjon og FDV. Noen hjemme / gi tilgang."
+          "tekst": "Dag: Rørlegger besøk 2\nToalett, dusj og vask er montert av rørlegger. Husk å få med sluttdokumentasjon og FDV."
         },
         {
           "id": "2026-12-18-1",
-          "tekst": "Kveld: Rengjøring og dokumenter\nRengjør uten vann på de malte veggene. Samle bilder av hvert lag, kvitteringer, datablad og FDV."
+          "tekst": "Kveld / lørdag: Dusjvegg og lamper i tak\nMonter Celeste dobbel nisjedør og taklamper. Hull og skruer gjennom det malte systemet skal tettes med våtromsfugemasse, og bor helst ikke i selve dusjsonen. Vær forsiktig med det nymalte gulvet."
         }
       ]
     },
@@ -207,11 +198,11 @@
       "dato": "2026-12-19",
       "ukedag": "lørdag",
       "tørker": false,
-      "tørketid": "Ingen tørketid",
+      "tørketid": "Vegger herder til 24.12. Ikke vask gulvet før 31.12.",
       "oppgaver": [
         {
           "id": "2026-12-19-1",
-          "tekst": "Siste arbeidsdag: buffer og finish\nRest av arbeid, sluttsjekk av hele badet. Dusjen skal fortsatt ikke brukes; 10 døgn utløper torsdag 24.12."
+          "tekst": "Siste arbeidsdag: Finish, rengjøring og dokumenter\nFerdigstill eventuell rest på dusjvegg og taklamper. Rengjør forsiktig uten vann på veggene og uten våtvask på gulvet (vent 2 uker). Samle bilder, kvitteringer, datablad og FDV. Dusjen kan brukes fra torsdag 24.12."
         }
       ]
     },
@@ -301,8 +292,8 @@
     },
     {
       "fag": "Rørlegger, besøk 2",
-      "hva": "Montere toalett (limt Gustavsberg Nautic) og servant med kran. Avklar dusjsettet. Lekkasjesjekk, sluttdokumentasjon og FDV.",
-      "naar": "Fre 18.12 morgen (booket)",
+      "hva": "Montert toalett, dusj og vask. Husk sluttdokumentasjon og FDV.",
+      "naar": "Fre 18.12 (utført)",
       "hjemme": "Noen hjemme eller gi tilgang"
     },
     {
